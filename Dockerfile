@@ -1,4 +1,4 @@
-FROM telegraf:1.40.4-alpine
+FROM telegraf:1.41.0-alpine
 
 RUN apk update && apk add --no-cache \
     smartmontools \ 
